@@ -1,0 +1,29 @@
+name: Runner
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: micro-tmf-runner
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run robots
+        run: timeout 240 python3 multi_asset_robot.py
+      - name: Commit state back
+        run: |
+          git config user.name "68-runner"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add multi_asset_state.json multi_asset_ledger.csv daily_bars_cache.json
+          git diff --cached --quiet || git commit -m "runner: update state [skip ci]"
+          git push
