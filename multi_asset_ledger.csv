@@ -760,3 +760,7 @@ time,robot,symbol,action,side,price,qty,reason,pnl_twd,equity
 2026-12-21T00:16:34.751355+00:00,D,MES,close,short,7379.982142857143,0.199988,stop mfe=0.8 mae=9.2 vwap_touch=0 vwap= slip=1.3,-313,972741
 2026-12-21T00:16:34.751355+00:00,D,BTC,close,short,46555.28928571429,0.156796,target mfe=425.4 mae=0.0 vwap_touch=0 vwap= slip=283.6,350,971028
 2026-12-21T00:16:34.751355+00:00,D,ETH,close,short,1542.2578571428571,4.730354,target mfe=13.2 mae=0.0 vwap_touch=0 vwap= slip=8.5,491,969462
+2026-12-21T05:56:16.243614+00:00,C,MES,close,short,7386.910714285715,0.198317,stop mfe=6.5 mae=12.0 vwap_touch=0 vwap= slip=2.8,-349,971408
+2026-12-21T05:56:16.243614+00:00,C,MNQ,close,short,28215.098214285714,0.130014,stop mfe=0.0 mae=85.8 vwap_touch=0 vwap= slip=42.7,-419,971726
+2026-12-21T05:56:16.243614+00:00,F,MNQ,close,short,28256.10714285714,0.137799,stop mfe=93.0 mae=199.0 vwap_touch=0 vwap=27754.50494146193 slip=1.6,-1848,1025246
+2026-12-21T05:56:16.243614+00:00,H,MNQ,close,short,28256.10714285714,0.134146,stop mfe=93.0 mae=199.0 vwap_touch=0 vwap=27754.50494146193 slip=1.6,-1799,993952
