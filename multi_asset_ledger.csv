@@ -845,3 +845,6 @@ time,robot,symbol,action,side,price,qty,reason,pnl_twd,equity
 2026-12-26T00:58:35.744901+00:00,C,BTC,close,long,49781.44285714286,0.150934,target mfe=661.9 mae=0.0 vwap_touch=0 vwap= slip=144.3,2122,984124
 2026-12-26T07:10:02.426258+00:00,C,BTC,open,long,48940.0,0.152418,fade norm=-10.00,0,984124
 2026-12-26T07:10:02.426258+00:00,D,ETH,open,long,1558.62,4.728202,fade norm=-6.71,0,972269
+2026-12-26T14:13:37.560966+00:00,C,BTC,close,long,49099.985714285714,0.152418,target mfe=516.0 mae=0.0 vwap_touch=0 vwap= slip=339.9,558,984682
+2026-12-26T14:13:37.560966+00:00,C,ETH,open,short,1577.52,4.731194,fade norm=3.08,0,984682
+2026-12-26T14:13:37.560966+00:00,D,ETH,close,long,1564.225714285714,4.728202,target mfe=19.2 mae=0.0 vwap_touch=0 vwap= slip=13.3,631,972900
