@@ -919,3 +919,5 @@ time,robot,symbol,action,side,price,qty,reason,pnl_twd,equity
 2027-01-01T00:10:40.270287+00:00,C,ETH,open,short,1603.74,4.672115,fade norm=4.29,0,992474
 2027-01-01T00:10:40.270287+00:00,D,SPY,close,long,723.0286080496652,10.216847,target mfe=2.5 mae=0.0 vwap_touch=0 vwap= slip=0.4,668,976204
 2027-01-01T15:46:27.244624+00:00,C,ETH,close,short,1608.315,4.672115,stop mfe=2.1 mae=12.0 vwap_touch=0 vwap= slip=5.9,-956,991518
+2027-01-01T21:51:33.300298+00:00,C,BTC,open,long,47602.3,0.157254,fade norm=-3.29,0,991518
+2027-01-01T21:51:33.300298+00:00,C,ETH,open,long,1564.93,4.78337,fade norm=-3.76,0,991518
